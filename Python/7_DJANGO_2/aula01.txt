@@ -1,0 +1,4 @@
+N:1 --> many to one --> 1 usuário tem N tarefas, 1 tarefa tem 1 usuário
+N:N --> many to many --> 1 tarefa pode ter N eiquetas, 1 etiqueta pode ter N tarefas
+1:1 --> one to one --> mais restrito (melhor organização)
+

@@ -1,0 +1,12 @@
+{% extends 'tarefas/base.html' %}
+
+{% block titulo %}Adicionar Tarefa Nova{% endblock%}
+
+{% block corpo %}
+<h2>Tela de adicionar</h2>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Cadastrar" />
+</form>
+{% endblock %}

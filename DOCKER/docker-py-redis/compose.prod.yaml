@@ -1,0 +1,12 @@
+services:
+  web:
+    image: servidor
+    ports:
+      - "80:5000"
+    restart: always
+    depends_on:
+      - redis
+  
+  redis:
+    image: "redis"
+    restart: always
