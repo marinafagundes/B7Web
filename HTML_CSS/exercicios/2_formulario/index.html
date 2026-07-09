@@ -1,0 +1,282 @@
+<html>
+<head>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, user-scalable=0" />
+
+<link rel="stylesheet" type="text/css" href="assets/css/template.css" />
+
+<script type="text/javascript">
+window.onload = function(){
+	document.querySelector(".menuMobile").addEventListener("click", function(){
+		if(document.querySelector(".menu nav ul").style.display == 'flex') {
+			document.querySelector(".menu nav ul").style.display = 'none';
+		} else {
+			document.querySelector(".menu nav ul").style.display = 'flex';
+		}
+	});
+};
+</script>
+
+<title>Matrícula</title>
+
+</head>
+
+<body>
+
+<header>
+	<div class="container">
+		<div class="logo">
+			<a href=""><img src="assets/images/logo.png" /></a>
+		</div>
+		<div class="menu">
+			<nav>
+				<div class="menuMobile">
+					<div class="mm_line"></div>
+					<div class="mm_line"></div>
+					<div class="mm_line"></div>
+				</div>
+				<ul>
+					<li ><a href="">HOME</a></li>
+					<li><a href="">COLÉGIO SABER</a></li>
+					<li><a href="">NOSSO ENSINO</a></li>
+					<li class="active"><a href="">MATRÍCULA</a></li>
+					<li><a href="">CONTATO</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+</header>
+
+<section id="student_info">
+    <div class="student">
+        <h1>Aluno</h1>
+
+        <div class="form_field">
+            <label for="student_name">Nome completo:</label>
+            <input type="text" id="student_name" name="student_name" 
+                placeholder="Nome do(a) aluno(a)"
+                title="Digite o nome completo do(a) aluno(a)"/>
+        </div>
+
+        <div class="form_field">
+            <label for="student_age">Idade:</label>
+            <input type="number" id="student_age" name="student_age" 
+                title="Digite a idade do(a) aluno(a)"
+                placeholder="2"/>
+        </div>
+
+        <div class="form_field">
+            <label for="student_date">Data de nascimento:</label>
+            <input type="date" id="student_date" name="student_date" 
+                title="Digite a data de nascimento do(a) aluno(a)"/>
+        </div>
+
+        <div class="form_field">
+            <label for="student_cpf">CPF:</label>
+            <input type="text" id="student_cpf" name="student_cpf" 
+                placeholder="000.000.000-00"   
+                maxlength="14" 
+                pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+                inputmode="numeric"
+                title="Digite o CPF no formato 000.000.000-00"/>
+        </div>
+
+    </div>
+
+    <div class="parents">
+        <h1>Filiação</h1>
+        <div class="parent1">
+            <h3>Filiação 1</h3>
+
+            <div class="form_field">
+                <label for="parent1_name">Nome completo:</label>
+                <input type="text" id="parent1_name" name="parent1_name" 
+                    placeholder="Nome da filiação 1"
+                    title="Digite o nome completo da filiação 1"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_address">Endereço:</label>
+                <input type="text" id="parent1_address" name="parent1_address" 
+                    title="Digite o endereço da filiação 1"
+                    placeholder="Rua 123, 123, Complemento, Bairro 123"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_city">Cidade:</label>
+                <input type="text" id="parent1_city" name="parent1_city" 
+                    title="Digite a cidade da filiação 1"
+                    placeholder="Nome da cidade"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_state">Estado:</label>
+                <select name="parent1_state" id="parent1_state" required>
+                    <option value="" disabled selected>Selecione um estado</option>
+                    <option value="AC">Acre</option>
+                    <option value="AL">Alagoas</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="DF">Distrito Federal</option>
+                    <option value="ES">Espírito Santo</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="PA">Pará</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PR">Paraná</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="SE">Sergipe</option>
+                    <option value="TO">Tocantins</option>
+                </select>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_date">Data de nascimento:</label>
+                <input type="date" id="parent1_date" name="parent1_date" 
+                    title="Digite a data de nascimento do(a) aluno(a)"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_cpf">CPF:</label>
+                <input type="text" id="parent1_cpf" name="parent1_cpf" 
+                    placeholder="000.000.000-00"   
+                    maxlength="14" 
+                    pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+                    inputmode="numeric"
+                    title="Digite o CPF no formato 000.000.000-00"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_phone">Telefone:</label>
+                <input type="text" id="parent1_phone" name="parent1_phone" 
+                    placeholder="(00) 00000-0000"   
+                    maxlength="15" 
+                    pattern="\(\d{2}\)\s\d{5}-\d{4}"
+                    inputmode="numeric"
+                    title="Digite telefone no formato (00) 00000-0000"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent1_email">E-mail:</label>
+                <input type="email" id="parent1_email" name="parent1_email" 
+                    placeholder="filiacao1@mail.com"   
+                    title="Digite o email da filiação 1"/>
+            </div>
+        </div>
+
+        <div class="parent2">
+            <h3>Filiação 2</h3>
+
+            <div class="form_field">
+                <label for="parent2_name">Nome completo:</label>
+                <input type="text" id="parent2_name" name="parent2_name" 
+                    placeholder="Nome da filiação 2"
+                    title="Digite o nome completo da filiação 2"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_address">Endereço:</label>
+                <input type="text" id="parent2_address" name="parent2_address" 
+                    title="Digite o endereço da filiação 2"
+                    placeholder="Rua 123, 123, Complemento, Bairro 123"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_city">Cidade:</label>
+                <input type="text" id="parent2_city" name="parent2_city" 
+                    title="Digite a cidade da filiação 2"
+                    placeholder="Nome da cidade"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_state">Estado:</label>
+                <select name="parent2_state" id="parent2_state" required>
+                    <option value="" disabled selected>Selecione um estado</option>
+                    <option value="AC">Acre</option>
+                    <option value="AL">Alagoas</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="DF">Distrito Federal</option>
+                    <option value="ES">Espírito Santo</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="PA">Pará</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PR">Paraná</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="SE">Sergipe</option>
+                    <option value="TO">Tocantins</option>
+                </select>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_date">Data de nascimento:</label>
+                <input type="date" id="parent2_date" name="parent2_date" 
+                    title="Digite a data de nascimento da filiação 2"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_cpf">CPF:</label>
+                <input type="text" id="parent2_cpf" name="parent2_cpf" 
+                    placeholder="000.000.000-00"   
+                    maxlength="14" 
+                    pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+                    inputmode="numeric"
+                    title="Digite o CPF no formato 000.000.000-00"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_phone">Telefone:</label>
+                <input type="text" id="parent2_phone" name="parent2_phone" 
+                    placeholder="(00) 00000-0000"   
+                    maxlength="15" 
+                    pattern="\(\d{2}\)\s\d{5}-\d{4}"
+                    inputmode="numeric"
+                    title="Digite telefone no formato (00) 00000-0000"/>
+            </div>
+
+            <div class="form_field">
+                <label for="parent2_email">E-mail:</label>
+                <input type="email" id="parent2_email" name="parent2_email" 
+                    placeholder="filiacao2@mail.com"   
+                    title="Digite o email da filiação 2"/>
+            </div>
+
+        </div>
+    </div>
+
+    <button type="submit">Enviar matrícula</button>
+
+
+</section>
+
+
+</body>
+</html>

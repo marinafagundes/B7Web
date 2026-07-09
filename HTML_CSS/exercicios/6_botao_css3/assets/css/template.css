@@ -1,0 +1,81 @@
+.btn-css3{
+    position: relative;
+    overflow: hidden;
+
+    padding: 18px 42px;
+    font-size: 30px;
+    color: white;
+    border: 1px solid #2b74aa;
+    border-radius: 18px;
+    cursor: pointer;
+
+    background: linear-gradient(
+        #4ea4e0,
+        #2c84c8
+    );
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.4),
+        0 3px 5px rgba(0,0,0,.3);
+
+    text-shadow: 0 -1px 1px rgba(0,0,0,.35);
+
+    transition:
+        background .2s ease,
+        box-shadow .2s ease,
+        transform .1s ease;
+}
+
+.btn-css3::before{
+    content:"";
+    position:absolute;
+
+    top:0;
+    left:0;
+    right:0;
+    height:50%;
+
+    background:linear-gradient(
+        rgba(255,255,255,.35),
+        rgba(255,255,255,0)
+    );
+
+    pointer-events:none;
+}
+
+.btn-css3:hover{
+    background: linear-gradient(
+        #63b4ec,
+        #3793d8
+    );
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.55),
+        0 4px 8px rgba(0,0,0,.35);
+
+    transform: translateY(-1px);
+}
+
+.btn-css3:hover::before{
+    background: linear-gradient(
+        rgba(255,255,255,.45),
+        rgba(255,255,255,0)
+    );
+}
+
+.btn-css3:active{
+    background: linear-gradient(
+        #2c84c8,
+        #4ea4e0
+    );
+
+    transform: translateY(2px);
+
+    box-shadow:
+        inset 0 3px 8px rgba(0,0,0,.25),
+        0 1px 2px rgba(0,0,0,.25);
+}
+
+.btn-css3:active::before{
+    opacity: .15;
+}

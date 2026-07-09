@@ -1,0 +1,278 @@
+* {
+    font-family: Arial;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    height: 120px;
+}
+
+header img {
+    height: 80px;
+    width: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 990px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+nav ul, 
+nav li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #727272;
+}
+
+nav .active a,
+nav a:hover {
+    background-color: #cc9933;
+    color: #FFFFFF;
+}
+
+#banner {
+    display: flex;
+    justify-content: center;
+    background-image: url('../images/img1.avif');
+    background-position: center;
+    background-size: cover;
+    height: 670px;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.banner_headline {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner_headline h1 {
+    font-size: 70px;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 2px 2px #000;
+    margin: 0;
+    padding: 0;
+    max-width: 350px;
+}
+
+.banner_headline h2 {
+    font-size: 21px;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 2px 2px #000;
+    margin: 0;
+    padding: 0;
+    max-width: 350px;
+    margin-top: 30px;
+}
+
+.banner_options {
+    height: 210px;
+    display: flex;
+}
+
+.banner1,
+.banner2,
+.banner3 {
+    flex: 1;
+    color: #FFFFFF;
+    padding: 20px;
+}
+
+.banner1 {
+    background-color: #cc9933;
+}
+
+.banner2 {
+    background-color: #ff0000;
+}
+
+.banner3 {
+    background-color: #000000;
+}
+
+.banner_title {
+    font-size: 21px;
+}
+
+.banner_desc {
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.banner_options a {
+    display: inline-block;
+    border: 1px solid #FFFFFF;
+    padding: 5px;
+    color: #FFFFFF;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.banner_options a:hover {
+    background-color: #FFFFFF;
+    color: #cc9933;
+}
+
+.banner_line {
+    border-bottom:#ff0000 1px solid;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    color: #ffffff;
+}
+
+.flex { 
+    display: flex;
+    flex-wrap: wrap;
+}
+
+footer {
+    background-color: #1e1e1e;
+    display: flex;
+    justify-content: center;
+}
+
+.flexColumn {
+    flex-direction: column;
+}
+
+.footer_copyright {
+    border-top: 1px solid #2c2c2c;
+    height: 40px;
+    line-height: 40px;
+    color: #5c5c5c;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+.menuMobile {
+	display:none;
+	width:40px;
+	height:40px;
+	margin-top:40px;
+	margin-bottom:40px;
+	margin-right:20px;
+}
+
+.mm_line {
+	height:3px;
+	background-color:#cc9933;
+}
+
+@media (max-width:600px) {
+
+	.banner_headline {
+		padding:20px;
+	}
+	.banner_headline h1 {
+		font-size:55px;
+	}
+	.banner_headline h2 {
+		font-size:17px;
+	}
+
+	.banner_options {
+		height:auto;
+		flex-direction:column;
+	}
+
+	.container {
+		flex-direction:column;
+        display: block;
+	}
+
+	#geral section,
+	#geral aside {
+		padding:20px;
+        width: 100%;
+        margin-bottom: 20px;
+	}
+
+    .container {
+        flex-direction: column;
+    }
+
+	.footer_menu {
+		flex-direction:column;
+	}
+	.footer_area {
+		flex-direction: column;
+		padding:20px;
+	}
+
+	.footer_copyright {
+		padding-left:20px;
+	}
+
+	header .container {
+		flex-direction: row;
+	}
+
+	nav ul {
+		flex-direction: column;
+		display:none;
+		position: absolute;
+	    left: 0;
+	    width: 100%;
+	    background-color: #FFFFFF;
+	}
+
+	header {
+		height:auto;
+	}
+	.logo {
+		padding-left:20px;
+	}
+
+	.menuMobile {
+		display:flex;
+		flex-direction: column;
+		justify-content:space-around;
+        color: #000000;
+	}
+
+    .footer_area .container {
+        flex-direction: column;
+    }
+
+    .footer_areaitem {
+        margin-bottom: 20px;
+    }
+}
+

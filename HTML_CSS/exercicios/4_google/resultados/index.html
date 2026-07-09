@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=0" />
+
+    <link rel="stylesheet" type="text/css" href="assets/css/template.css" />
+
+    <title>Google Results UI Clone</title>
+
+</head>
+
+<body>
+    <header class="menu">
+        <div class="menu__top">
+            <div class="menu__section left">
+                <img class="menu__logo" src="assets/images/logo.png" alt="Homepage" />
+            </div>
+
+            <div class="menu__section center">
+                <div class="menu__search-bar">
+                    <input 
+                        class="menu__search" 
+                        type="text"
+                        placeholder="Search Google or type a URL"
+                    />
+                    <div class="menu__search-bar-border">
+                        <button class="menu__search-button">
+                            <img class="menu__icon-center1" src="assets/images/keyboard.png" alt="Virtual Keyboard" />
+                        </button>
+
+                        <button class="menu__search-button">
+                            <img class="menu__icon-center2" src="assets/images/mic.png" alt="Voice Search" />
+                        </button>
+
+                        <button class="menu__search-button">
+                            <img class="menu__icon-center3" src="assets/images/search.png" alt="Search" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu__section right">
+                <button class="menu__button">
+                    <img class="menu__icon" src="assets/images/more-icon.svg" alt="More Apps" />
+                </button>
+                <button class="menu__button">
+                    <div class="menu__profile">
+                        <img class="menu__avatar--frame" src="assets/images/circle-frame.svg" alt="Avatar Frame" />
+                        <img class="menu__avatar" src="assets/images/avatar-17.svg" alt="Avatar Picture" />
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <nav class="menu__bottom">
+            <div class="menu__section left"></div>
+
+            <div class="menu__section center">
+                <ul class="menu__section list">
+                    <li><a class="menu__link--active" href="">Todas</a></li>
+                    <li><a class="menu__link" href="">Shopping</a></li>
+                    <li><a class="menu__link" href="">Notícias</a></li>
+                    <li><a class="menu__link" href="">Imagens</a></li>
+                    <li><a class="menu__link" href="">Vídeos</a></li>
+                    <li><a class="menu__link" href="">Mais</a></li>
+                    <li><a class="menu__link" href="">Configurações</a></li>
+                    <li><a class="menu__link" href="">Ferramentas</a></li>
+                </ul>
+            </div>
+
+            <div class="menu__section right"></div>
+        </nav>
+
+    </header>
+    
+    <main class="results">
+        <p class="results__count">
+            About XXX.XXX.XXX results (X.XX seconds)
+        </p>
+
+        <section class="results__list">
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+
+            <article class="result">
+                <div class="result__top">
+                    <div class="result__info">
+                        <img class="result__favicon" src="assets/images/favicon.png" alt="Result Icon" />
+                        <div class="result__site">
+                            <span class="result__site-name">Example</span>
+                            <span class="result__site-url"><a href="">www.example.com</a></span>
+                        </div>
+                    </div>
+
+                    <button class="result__button">
+                        <img class="result__icon" src="assets/images/more.svg" alt="More Options" />
+                    </button>
+                </div>
+
+                <div class="result__bottom">
+                    <h2 class="result__title">
+                        <a href="">Result Title</a>
+                    </h2>
+                    <p class="result__description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="related">
+            <h3 class="related__title">Other people searched for</h3>
+
+            <div class="related__list">
+                <a href="" class="related__item">Example search one</a>
+                <a href="" class="related__item">Example search two</a>
+                <a href="" class="related__item">Example search three</a>
+                <a href="" class="related__item">Example search four</a>
+                <a href="" class="related__item">Example search five</a>
+                <a href="" class="related__item">Example search six</a>
+                <a href="" class="related__item">Example search seven</a>
+                <a href="" class="related__item">Example search eight</a>
+            </div>
+        </section>
+
+        <section class="results__pagination">
+            <nav class="pagination">
+                <div class="pagination__logo">
+                    <button class="pagination__button">
+                        <img class="pagination__icon" src="assets/images/logo.png" alt="Pagination Logo" />
+                    </button>
+
+                    <button class="pagination__next-button">
+                        <img class="pagination__next" src="assets/images/right-arrow.png" alt="Next Page" />
+                    </button>
+                </div>
+
+                <div class="pagination__pages">
+                    <a class="results__pagination-button--active" href="">1</a>
+                    <a class="results__pagination-button" href="">2</a>
+                    <a class="results__pagination-button" href="">3</a>
+                    <a class="results__pagination-button" href="">4</a>
+                    <a class="results__pagination-button" href="">5</a>
+                    <a class="results__pagination-button" href="">6</a>
+                    <a class="results__pagination-button" href="">7</a>
+                    <a class="results__pagination-button" href="">8</a>
+                    <a class="results__pagination-button" href="">9</a>
+                    <a class="results__pagination-button" href="">10</a>
+                </div>
+
+                <div class="pagination__pages-more">
+                    <a class="results__pagination-button" href="">More</a>
+                </div>
+            </nav>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__info">
+            <p class="footer__info-text">The results are not personalized</p>
+        </div>
+
+        <div class="footer__location">
+            <div class="footer__country">
+                Country
+            </div>
+
+            <div class="footer__city-state">
+                City - State
+            </div>
+
+            <div class="footer__buttons">
+                <a class="footer__button" href="">From your IP Address</a>
+                <p class="hyphen"> - </p>
+                <a class="footer__button" href="">Refresh place</a>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <nav class="footer__links">
+                <a href="">Help</a>
+                <a href="">Send feedback</a>
+                <a href="">Privacy</a>
+                <a href="">Terms</a>
+            </nav>
+        </div>
+    
+    </footer>
+</body>
+
+</html>
+

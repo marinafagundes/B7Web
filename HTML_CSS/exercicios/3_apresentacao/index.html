@@ -1,0 +1,102 @@
+<html>
+<head>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, user-scalable=0" />
+
+<link rel="stylesheet" type="text/css" href="assets/css/template.css" />
+
+<script type="text/javascript">
+window.onload = function(){
+	document.querySelector(".menuMobile").addEventListener("click", function(){
+		if(document.querySelector(".menu nav ul").style.display == 'flex') {
+			document.querySelector(".menu nav ul").style.display = 'none';
+		} else {
+			document.querySelector(".menu nav ul").style.display = 'flex';
+		}
+	});
+};
+</script>
+
+<title>Zelda: Echoes of Wisdom</title>
+
+</head>
+
+<body>
+
+<header>
+	<div class="container">
+		<div class="logo">
+			<a href=""><img src="assets/images/logo.png" /></a>
+		</div>
+
+		<div class="menu">
+			<nav>
+				<div class="menuMobile">
+					<div class="mm_line"></div>
+					<div class="mm_line"></div>
+					<div class="mm_line"></div>
+				</div>
+				<ul>
+					<li class="active"><a href="">HOME</a></li>
+					<li><a href="">ZELDA</a></li>
+                    <li><a href="">NINTENDO</a></li>
+					<li><a href="">WHERE TO BUY?</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+</header>
+
+<section id="banner">
+    <div class="container column">
+
+        <div class="banner_headline">
+            <h1>Zelda: Echoes of Wisdom</h1>
+            <h2>You can play with Princess Zelda!</h2>
+        </div>
+
+        <div class="banner_options">
+            <div class="banner1">
+                <div class="banner_title">The Legend of Zelda</div>
+                <div class="banner_desc">The Legend of Zelda is a video game series created by Japanese game designers Shigeru Miyamoto and Takashi Tezuka. It is primarily developed and published by Nintendo, but some installments and re-releases have been outsourced to Flagship, Grezzo, and Tantalus Media.</div>
+                <a href="">Read more</a>
+            </div>
+
+            <div class="banner2">
+                <div class="banner_title">Nintendo</div>
+                <div class="banner_desc">Nintendo Co., Ltd. is a Japanese multinational video game company headquartered in Kyoto. It develops, publishes, and manufactures both video games and video game consoles.</div>
+                <a href="">Read more</a>
+            </div>
+
+            <div class="banner3">
+                <div class="banner_title">Pricing</div>
+
+                <div class="banner_line">
+                    <span>Japan</span>
+                    <span>¥7,678</span>
+                </div>
+
+                <div class="banner_line">
+                    <span>United States</span>
+                    <span>$59.99</span>
+                </div>
+
+                <div class="banner_line">
+                    <span>Brazil</span>
+                    <span>R$ 399,99</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer_copyright">
+        Copyright - Todos os direitos reservados
+    </div>  
+</footer>
+
+
+</body>
+</html>
